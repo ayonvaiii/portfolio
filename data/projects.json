@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Personal portfolio website",
+    "type": "web",
+    "kind": "Web",
+    "description": "This five-page website, built with HTML, CSS, JavaScript and jQuery. Projects load with Ajax, and the contact form is validated in the browser. I tested it in Chrome and Firefox and at mobile size.",
+    "tools": "HTML5, CSS3, JavaScript, jQuery, Ajax, GitHub Pages"
+  },
+  {
+    "title": "Test cases for a login and registration module",
+    "type": "manual",
+    "kind": "Manual testing",
+    "description": "Wrote positive, negative and boundary test cases for sign-up and login, such as empty fields, a wrong password and the maximum password length. I ran each case and recorded whether it passed or failed.",
+    "tools": "Google Sheets, boundary value analysis, equivalence partitioning"
+  },
+  {
+    "title": "Bug reports for an e-commerce demo site",
+    "type": "manual",
+    "kind": "Manual testing",
+    "description": "Explored the cart and checkout flow of a practice shopping site, then wrote bug reports with steps to reproduce, expected and actual results, severity and screenshots.",
+    "tools": "Jira, Chrome DevTools"
+  },
+  {
+    "title": "Automated login test with Selenium",
+    "type": "automation",
+    "kind": "Automation",
+    "description": "Wrote a Selenium WebDriver script that opens a practice login page, enters valid and invalid details, and checks that the right message appears for each case.",
+    "tools": "Selenium WebDriver, Python, ChromeDriver"
+  },
+  {
+    "title": "API checks with Postman",
+    "type": "api",
+    "kind": "API testing",
+    "description": "Sent GET, POST, PUT and DELETE requests to a public practice API and added Postman tests that check status codes, response time and the returned JSON fields.",
+    "tools": "Postman, JSON"
+  }
+]
