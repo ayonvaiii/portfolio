@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Kawser Ahamed Ayon, CSE student at Daffodil International University focused on Software Quality Assurance.">
+  <meta name="author" content="Kawser Ahamed Ayon">
+  <title>Kawser Ahamed Ayon | Software QA Engineer in Training</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Common navigation: the same on every page -->
+  <header class="site-header">
+    <nav class="wrap nav-bar" aria-label="Main navigation">
+      <a class="brand" href="index.html">Kawser<span>.</span>QA</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <!-- Hero: who I am + live "test run" -->
+    <section class="wrap hero">
+      <div>
+        <h1>Kawser Ahamed Ayon</h1>
+        <p class="role">CSE student at Daffodil International University, training to become a Software Quality Assurance engineer.</p>
+        <p>I test software the way a careful user would use it, and then the way a careless one would. I write clear test cases, automate the checks that repeat, and report bugs so developers can fix them quickly.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="projects.html">See my projects</a>
+          <a class="btn btn-ghost" href="contact.html">Contact me</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img class="hero-photo" src="images/profile.jpg" alt="Portrait of Kawser Ahamed Ayon wearing a grey polo shirt" width="461" height="579">
+        <div class="test-run" role="img" aria-label="A test run showing how I work: requirements read, test cases written, one bug found, reported and retested.">
+          <p class="run-title">$ run quality-check --tester kawser</p>
+          <ul id="run-log">
+            <li class="ok">requirements read and understood</li>
+            <li class="ok">test cases written for every feature</li>
+            <li class="ok">repeated checks automated</li>
+            <li class="fail">bug: form submits twice on double-click</li>
+            <li class="ok">bug reported, fixed and retested</li>
+            <li class="result">result: ready to ship</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- What I do -->
+    <section class="section">
+      <div class="wrap">
+        <h2>What I work on</h2>
+        <div class="focus-grid">
+          <div>
+            <h3>Manual testing</h3>
+            <p>Writing test cases from requirements, exploring features by hand and logging clear, reproducible bug reports.</p>
+          </div>
+          <div>
+            <h3>Automation testing</h3>
+            <p>Turning repeated checks into scripts with Selenium WebDriver so regression testing is faster and more reliable.</p>
+          </div>
+          <div>
+            <h3>Web fundamentals</h3>
+            <p>Building pages with HTML, CSS, JavaScript and jQuery, which helps me understand exactly what I am testing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick links to the other pages -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Explore this site</h2>
+        <ul class="next-links">
+          <li><a href="about.html">About me and my education</a></li>
+          <li><a href="skills.html">My QA skills and tools</a></li>
+          <li><a href="projects.html">Projects I have built and tested</a></li>
+          <li><a href="contact.html">Send me a message</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>&copy; <span id="year">2026</span> Kawser Ahamed Ayon &middot; Built with HTML, CSS, JavaScript and jQuery</p>
+      <ul>
+        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">Top</button>
+
+  <!-- jQuery (local copy), then my own script -->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

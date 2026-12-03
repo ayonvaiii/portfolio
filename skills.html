@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Software testing skills and tools of Kawser Ahamed Ayon: manual testing, automation testing, API testing and more.">
+  <meta name="author" content="Kawser Ahamed Ayon">
+  <title>Skills | Kawser Ahamed Ayon</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Common navigation: the same on every page -->
+  <header class="site-header">
+    <nav class="wrap nav-bar" aria-label="Main navigation">
+      <a class="brand" href="index.html">Kawser<span>.</span>QA</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Skills</h1>
+        <p>The testing skills and tools I use, and how confident I am with each.</p>
+      </div>
+    </header>
+
+    <!-- Skills table -->
+    <section class="section">
+      <div class="wrap">
+        <h2>Skills and tools</h2>
+        <div class="table-wrap">
+          <table id="skills-table">
+            <caption>My QA skill set</caption>
+            <thead>
+              <tr>
+                <th scope="col">Skill</th>
+                <th scope="col">What I can do</th>
+                <th scope="col">Tools</th>
+                <th scope="col">Level</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Manual testing</td>
+                <td>Write test cases and test scenarios, run them, record results</td>
+                <td>Excel / Google Sheets</td>
+                <td><span class="tag tag-pass">Confident</span></td>
+              </tr>
+              <tr>
+                <td>Test design techniques</td>
+                <td>Boundary value analysis, equivalence partitioning, decision tables</td>
+                <td>&mdash;</td>
+                <td><span class="tag tag-pass">Confident</span></td>
+              </tr>
+              <tr>
+                <td>Bug reporting</td>
+                <td>Write clear, reproducible bug reports with steps, expected and actual results</td>
+                <td>Jira</td>
+                <td><span class="tag tag-pass">Confident</span></td>
+              </tr>
+              <tr>
+                <td>Automation testing</td>
+                <td>Automate web UI checks such as login and form validation</td>
+                <td>Selenium WebDriver</td>
+                <td><span class="tag tag-wip">Improving</span></td>
+              </tr>
+              <tr>
+                <td>API testing</td>
+                <td>Send requests and check status codes and response data</td>
+                <td>Postman</td>
+                <td><span class="tag tag-wip">Improving</span></td>
+              </tr>
+              <tr>
+                <td>Testing life cycle</td>
+                <td>Understand SDLC and STLC, and where testing fits in each phase</td>
+                <td>&mdash;</td>
+                <td><span class="tag tag-pass">Confident</span></td>
+              </tr>
+              <tr>
+                <td>Web basics</td>
+                <td>Build and inspect pages, which helps when testing them</td>
+                <td>HTML, CSS, JavaScript, jQuery</td>
+                <td><span class="tag tag-wip">Improving</span></td>
+              </tr>
+              <tr>
+                <td>Version control</td>
+                <td>Track changes and publish projects</td>
+                <td>Git, GitHub</td>
+                <td><span class="tag tag-wip">Improving</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap two-col">
+        <div>
+          <h2>How I test a feature</h2>
+          <!-- Ordered list because this is a real sequence of steps -->
+          <ol class="steps">
+            <li>Read the requirements and ask questions about anything unclear.</li>
+            <li>Write test cases for normal, boundary and invalid inputs.</li>
+            <li>Run the tests and record each result as pass or fail.</li>
+            <li>Report every bug with clear steps to reproduce it.</li>
+            <li>Retest the fix and run regression tests on related features.</li>
+          </ol>
+        </div>
+        <div>
+          <h2>Tools I learn from</h2>
+          <!-- External links -->
+          <ul>
+            <li><a href="https://www.selenium.dev/documentation/" target="_blank" rel="noopener">Selenium documentation</a></li>
+            <li><a href="https://learning.postman.com/" target="_blank" rel="noopener">Postman Learning Center</a></li>
+            <li><a href="https://www.istqb.org/" target="_blank" rel="noopener">ISTQB (testing certification board)</a></li>
+            <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">MDN Web Docs: HTML</a></li>
+            <li><a href="https://api.jquery.com/" target="_blank" rel="noopener">jQuery API documentation</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>&copy; <span id="year">2026</span> Kawser Ahamed Ayon &middot; Built with HTML, CSS, JavaScript and jQuery</p>
+      <ul>
+        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">Top</button>
+
+  <!-- jQuery (local copy), then my own script -->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

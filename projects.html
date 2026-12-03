@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Kawser Ahamed Ayon in manual testing, automation testing, API testing and web development.">
+  <meta name="author" content="Kawser Ahamed Ayon">
+  <title>Projects | Kawser Ahamed Ayon</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Common navigation: the same on every page -->
+  <header class="site-header">
+    <nav class="wrap nav-bar" aria-label="Main navigation">
+      <a class="brand" href="index.html">Kawser<span>.</span>QA</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <header class="page-head">
+      <div class="wrap">
+        <h1>Projects</h1>
+        <p>Work I have built or tested. Use the buttons to filter by type.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="manual" aria-pressed="false">Manual testing</button>
+          <button type="button" data-filter="automation" aria-pressed="false">Automation</button>
+          <button type="button" data-filter="api" aria-pressed="false">API testing</button>
+          <button type="button" data-filter="web" aria-pressed="false">Web</button>
+        </div>
+
+        <!-- Projects are loaded here with Ajax from data/projects.json -->
+        <ul class="project-list" id="project-list" aria-live="polite">
+          <li class="status-note">Loading projects…</li>
+        </ul>
+        <noscript><p>Turn on JavaScript to see the project list.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>&copy; <span id="year">2026</span> Kawser Ahamed Ayon &middot; Built with HTML, CSS, JavaScript and jQuery</p>
+      <ul>
+        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">Top</button>
+
+  <!-- jQuery (local copy), then my own script -->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
